@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+# Ajuste os caminhos abaixo para os enderecos reais da area administrativa:
+Disallow: /admin/
+Disallow: /login/
+
+Sitemap: https://advwesleymartinsjardim.com.br/sitemap.xml
