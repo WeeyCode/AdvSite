@@ -645,9 +645,12 @@ tr:last-child td{border-bottom:none}
 
 /* ── PERGUNTAS E RESPOSTAS ── */
 .faq-page-body{max-width:64rem}
+.faq-page-head .container{text-align:center}
+.faq-page-head h1{margin-bottom:.7rem}
+.faq-page-head p{max-width:54rem;margin:0 auto}
 .faq-intro{max-width:52rem;margin:0 auto 2rem}
 .faq-list{max-width:58rem;margin:0 auto}
-.faq-item{background:#fff;border:1px solid var(--line-soft);border-top:2px solid var(--gold);margin-bottom:1rem;padding:1.35rem 1.5rem;position:relative;box-shadow:var(--shadow-sm);transition:border-color .25s,transform .25s,box-shadow .25s}
+.faq-item{background:#fff;border:1px solid rgba(23,24,26,.16);border-top:3px solid var(--gold);margin-bottom:1rem;padding:1.35rem 1.5rem;position:relative;box-shadow:0 3px 14px rgba(23,24,26,.09);transition:border-color .25s,transform .25s,box-shadow .25s}
 .faq-item:hover{border-color:var(--gold-border);border-top-color:var(--gold);transform:translateY(-2px);box-shadow:var(--shadow-md)}
 .faq-question{font-family:var(--serif);font-size:1.08rem;font-weight:600;line-height:1.45;color:var(--ink);margin:0 0 .55rem}
 .faq-answer{color:var(--text-primary)}
