@@ -94,6 +94,7 @@ Cole o resultado em `IP_SALT`. Esse valor serve para anonimizar IPs
 | Página | URL |
 |---|---|
 | Site | `http://localhost/wmj-site/` |
+| Perguntas e respostas | `http://localhost/wmj-site/perguntas-respostas.html` |
 | Política de Privacidade | `http://localhost/wmj-site/politica-privacidade.html` |
 | Termos de Uso | `http://localhost/wmj-site/termos-uso.html` |
 | Segurança da Informação | `http://localhost/wmj-site/seguranca.html` |
@@ -106,6 +107,7 @@ Cole o resultado em `IP_SALT`. Esse valor serve para anonimizar IPs
 ```
 wmj-site/
 ├── index.html                   Página inicial
+├── perguntas-respostas.html     FAQ de serviços, com JSON-LD FAQPage
 ├── politica-privacidade.html    LGPD
 ├── termos-uso.html              Termos
 ├── seguranca.html               Segurança da informação

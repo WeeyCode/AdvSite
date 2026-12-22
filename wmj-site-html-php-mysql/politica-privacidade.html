@@ -43,6 +43,7 @@
     <ul class="nav-links" id="navLinks">
       <li><a href="index.html#sobre">Sobre</a></li>
       <li><a href="index.html#servicos">Serviços</a></li>
+      <li><a href="perguntas-respostas.html">Perguntas e respostas</a></li>
       <li><a href="index.html#praticas">Na prática</a></li>
       <li><a href="index.html#lgpd">LGPD</a></li>
       <li><a href="index.html#seguranca">Segurança</a></li>
@@ -63,7 +64,7 @@
     </div>
   </div>
   <article class="page-body">
-    <p class="page-meta"><i class="fas fa-calendar-check" aria-hidden="true"></i> Última atualização: 09 de novembro de 2026</p>
+    <p class="page-meta"><i class="fas fa-calendar-check" aria-hidden="true"></i> Última atualização: 22 de dezembro de 2026</p>
     
 <h2>1. Quem trata seus dados</h2>
 <p>
@@ -79,10 +80,12 @@
 
 <h2>2. Quais dados são coletados</h2>
 <p>
-  <strong>Este site não coleta dados pessoais.</strong> Não há formulário de contato,
-  cadastro, login de visitante, área de cliente, comentário ou qualquer campo que envie
-  informação a partir das páginas públicas. Todo o conteúdo é informativo e servido
-  como página estática.
+  Este site não possui formulário de contato, cadastro, login de visitante, área de cliente,
+  comentários ou campo de envio de mensagens nas páginas públicas. A página inicial carrega
+  o beacon Cloudflare Web Analytics, que, segundo a documentação do provedor, coleta métricas
+  mínimas de tempo de carregamento para análise de desempenho. O escritório não recebe essas
+  métricas em seu banco de dados; o tratamento pelo provedor segue os termos e a política de
+  privacidade da Cloudflare.
 </p>
 <p>
   O primeiro contato é feito pelo visitante, por iniciativa própria, por e-mail ou
@@ -95,16 +98,17 @@
     <tr><th>Situação</th><th>O que é registrado</th><th>Onde</th></tr>
   </thead>
   <tbody>
-    <tr><td>Visita às páginas públicas</td><td>Nada. Nenhum dado é gravado, e não há ferramenta de análise de audiência.</td><td>&mdash;</td></tr>
+    <tr><td>Visita às páginas públicas</td><td>Na página inicial, o beacon Cloudflare Web Analytics coleta métricas técnicas mínimas de tempo de carregamento; não há formulário público nem registro dessas métricas no banco do escritório.</td><td>Cloudflare Web Analytics (conforme termos e política do provedor)</td></tr>
     <tr><td>Contato por e-mail ou WhatsApp</td><td>Os dados que o próprio titular informar na mensagem</td><td>Caixa de e-mail e aplicativo do escritório</td></tr>
     <tr><td>Acesso à área administrativa</td><td>Cookie de sessão técnica e registro de eventos de segurança, sem dados de visitantes</td><td>Servidor do site</td></tr>
   </tbody>
 </table>
 </div>
 <p>
-  <strong>Nenhum endereço IP de visitante é armazenado.</strong> Os registros técnicos de
+  O escritório não grava o endereço IP do visitante em seu banco de dados. Os registros técnicos de
   segurança da área administrativa usam apenas um código derivado (hash SHA-256 com sal
-  secreto), que não permite recuperar o IP original.
+  secreto), que não permite recuperar o IP original. A infraestrutura e o beacon da Cloudflare
+  podem processar dados técnicos de conexão conforme os próprios termos e avisos de privacidade.
 </p>
 <p>
   Não são coletados dados sensíveis (art. 5º, II, da LGPD), dados de crianças e
@@ -122,10 +126,14 @@
 
 <h2>4. Cookies e tecnologias similares</h2>
 <p>
-  Este site <strong>não utiliza cookies de publicidade, de análise de audiência ou de
-  redes sociais</strong>. Não há Google Analytics, pixel de rede social, mapa embutido
-  ou qualquer script de terceiro. Todos os arquivos (fontes, ícones, estilos e scripts)
-  são servidos pelo próprio domínio.
+  Este site não utiliza cookies de publicidade, pixels de redes sociais nem Google Analytics.
+  A página inicial carrega o beacon Cloudflare Web Analytics para métricas técnicas de
+  desempenho. Segundo a documentação da Cloudflare, o beacon coleta métricas mínimas de tempo
+  de carregamento e não rastreia usuários individualmente entre propriedades. O script é
+  carregado de static.cloudflareinsights.com; os dados são enviados ao endpoint indicado pela
+  Cloudflare para sites que usam o serviço. Consulte os termos e avisos de privacidade do
+  provedor para informações sobre o tratamento feito por ele. Fontes, ícones, estilos e os
+  demais scripts do site são servidos pelo próprio domínio.
 </p>
 <p>
   A única cookie utilizada é a <code>wmj_sessao</code>, técnica e estritamente
@@ -232,6 +240,7 @@
       <h4 id="f-nav">Navegação</h4>
       <a href="index.html#sobre">Sobre</a>
       <a href="index.html#servicos">Serviços</a>
+      <a href="perguntas-respostas.html">Perguntas e respostas</a>
       <a href="index.html#praticas">Na prática</a>
       <a href="index.html#lgpd">LGPD</a>
       <a href="index.html#como-funciona">Como funciona</a>

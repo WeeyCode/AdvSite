@@ -641,3 +641,18 @@ tr:last-child td{border-bottom:none}
 @media (max-width:600px){
   .pratica-lista-req{columns:1}
 }
+
+
+/* ── PERGUNTAS E RESPOSTAS ── */
+.faq-page-body{max-width:64rem}
+.faq-intro{max-width:52rem;margin:0 auto 2rem}
+.faq-list{max-width:58rem;margin:0 auto}
+.faq-item{background:var(--bg-card);border:1px solid var(--line-soft);margin-bottom:.65rem}
+.faq-item[open]{border-color:var(--gold-border)}
+.faq-item summary{cursor:pointer;list-style:none;padding:1.05rem 1.25rem;color:var(--ink);font-family:var(--serif);font-weight:600;font-size:1.02rem;line-height:1.5;position:relative;padding-right:3rem}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);color:var(--gold-text);font:600 1.3rem var(--sans)}
+.faq-item[open] summary::after{content:"−"}
+.faq-answer{padding:0 1.25rem 1.15rem;border-top:1px solid var(--line-soft)}
+.faq-answer p{margin-top:1rem;margin-bottom:0}
+.faq-cta{margin-top:2.5rem;text-align:center}
