@@ -648,12 +648,28 @@ tr:last-child td{border-bottom:none}
 .faq-page-head .container{text-align:center}
 .faq-page-head h1{margin-bottom:.7rem}
 .faq-page-head p{max-width:54rem;margin:0 auto}
+.faq-layout{display:grid;grid-template-columns:minmax(16rem,18rem) minmax(0,1fr);gap:1.5rem;align-items:start}
+.faq-toc{position:sticky;top:96px;max-height:calc(100vh - 112px);overflow-y:auto;background:#fff;border:1px solid rgba(23,24,26,.16);border-top:3px solid var(--gold);padding:1.2rem;box-shadow:0 3px 14px rgba(23,24,26,.09)}
+.faq-toc h2{font-family:var(--serif);font-size:1.05rem;color:var(--ink);margin:0 0 .75rem;padding:0 0 .65rem;border-bottom:1px solid var(--line-soft)}
+.faq-toc-list{margin:0;padding:0 0 0 1.25rem}
+.faq-toc-list li{position:static;padding:0;margin:0 0 .35rem;font-size:.8rem;line-height:1.5}
+.faq-toc-list li::before{content:none}
+.faq-toc-list li::marker{color:var(--gold-ink);font-weight:600}
+.faq-toc-list a{display:block;padding:.25rem .35rem;color:var(--gold-text);text-decoration:none;border-left:2px solid transparent;transition:background .2s,color .2s,border-color .2s}
+.faq-toc-list a:hover,.faq-toc-list a:focus-visible{background:var(--gold-subtle);color:var(--ink);border-left-color:var(--gold)}
+.faq-content{min-width:0}
 .faq-intro{max-width:52rem;margin:0 auto 2rem}
-.faq-list{max-width:58rem;margin:0 auto}
+.faq-list{max-width:none;margin:0}
 .faq-item{background:#fff;border:1px solid rgba(23,24,26,.16);border-top:3px solid var(--gold);margin-bottom:1rem;padding:1.35rem 1.5rem;position:relative;box-shadow:0 3px 14px rgba(23,24,26,.09);transition:border-color .25s,transform .25s,box-shadow .25s}
 .faq-item:hover{border-color:var(--gold-border);border-top-color:var(--gold);transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.faq-item{scroll-margin-top:100px}
 .faq-question{font-family:var(--serif);font-size:1.08rem;font-weight:600;line-height:1.45;color:var(--ink);margin:0 0 .55rem}
 .faq-answer{color:var(--text-primary)}
 .faq-answer p{font-size:.94rem;line-height:1.8;margin:0 0 .55rem}
 .faq-answer p:last-child{margin-bottom:0}
 .faq-more a{font-size:.87rem;font-weight:600;text-underline-offset:3px}
+@media (max-width:900px){
+  .faq-layout{grid-template-columns:1fr;gap:1rem}
+  .faq-toc{position:static;max-height:18rem}
+  .faq-list{max-width:58rem;margin:0 auto}
+}
