@@ -668,7 +668,7 @@ tr:last-child td{border-bottom:none}
 .faq-answer p{font-size:.94rem;line-height:1.8;margin:0 0 .55rem}
 .faq-answer p:last-child{margin-bottom:0}
 .faq-more a{font-size:.87rem;font-weight:600;text-underline-offset:3px}
-@media (max-width:900px){
+@media (max-width:760px){
   .faq-layout{grid-template-columns:1fr;gap:1rem}
   .faq-toc{position:static;max-height:18rem}
   .faq-list{max-width:58rem;margin:0 auto}
